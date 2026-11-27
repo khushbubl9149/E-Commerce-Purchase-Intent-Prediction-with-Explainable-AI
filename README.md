@@ -1,4 +1,19 @@
 # E-Commerce Purchase Intent Prediction with Explainable AI
+# Project: E-Commerce Purchase Intent Prediction with Explainable AI
+
+I developed this project to understand how Machine Learning can be used to predict customer purchasing behaviour on an e-commerce website.
+
+The main objective was to predict whether a visitor would complete a purchase based on their browsing activities, such as the number of pages visited, time spent on different pages, bounce rate, exit rate, visitor type, and other session-related information.
+
+I started by exploring and preparing the dataset, followed by data preprocessing and feature transformation. I trained and compared six Machine Learning algorithms: Logistic Regression, Decision Tree, Random Forest, XGBoost, LightGBM, and CatBoost.
+
+After model evaluation, I saved the selected model and built an interactive Streamlit dashboard. The dashboard provides different sections for purchase prediction, funnel analytics, model comparison, explainability, and system metrics.
+
+I also developed a FastAPI application to expose the prediction functionality through a REST API. To understand model performance and maintain experiment records, I integrated MLflow.
+
+Finally, I containerized the dashboard and API using Docker Compose so that both services can run in separate containers.
+
+This project helped me understand how different components of a Machine Learning application work together in a practical, end-to-end workflow.
 
 ## Project Overview
 
